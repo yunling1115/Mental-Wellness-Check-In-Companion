@@ -42,7 +42,8 @@ Your check-ins build up into a timeline. When you want to, you can ask Gemini fo
 
 | Daily Check-In | Weekly Summary |
 | :---: | :---: |
-| _screenshot here_ | _screenshot here_ |
+| <img width="836" height="523" alt="image" src="https://github.com/user-attachments/assets/e5850be7-e7a4-4132-a72e-1091ccd69594" />
+ | _screenshot here_ |
 
 ---
 

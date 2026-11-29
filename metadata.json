@@ -1,0 +1,6 @@
+{
+  "name": "MindCheck",
+  "description": "A calm dark-mode mental wellness check-in companion powered by Gemini for daily emotional reflections, personalized coping tips, and weekly emotional insight summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
